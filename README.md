@@ -5,8 +5,8 @@ Shocarty is a full-stack e-commerce web application built using the MERN stack. 
 
 ## 🌐 Live Demo
 
-- **Frontend:** YOUR_FRONTEND_URL
-- **Backend:** YOUR_BACKEND_URL
+- **Frontend:** https://shocarty.vercel.app/
+- **Backend:** https://shocarty.onrender.com/
 
 ## 🔑 Demo Accounts
 
