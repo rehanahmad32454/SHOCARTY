@@ -1,19 +1,6 @@
-//replace below part with this commented and add this part at deployment time
-
-// import os from "os";
-
-// app.use(
-//   fileUpload({
-//     useTempFiles: true,
-//     tempFileDir: os.tmpdir(),
-//     limits: {
-//       fileSize: parseInt(MAX_FILE_SIZE),
-//     },
-//   }),
-// );
-
 import express from "express";
 import cors from "cors";
+import os from "os";
 import cookieParser from "cookie-parser";
 import fileUpload from "express-fileupload";
 import { dbConnect } from "./configs/Database.js";
@@ -55,8 +42,10 @@ app.use(
 app.use(
   fileUpload({
     useTempFiles: true,
-    tempFileDir: "./tmp",
-    limits: { fileSize: MAX_FILE_SIZE },
+    tempFileDir: os.tmpdir(),
+    limits: {
+      fileSize: parseInt(MAX_FILE_SIZE),
+    },
   }),
 );
 app.use(cleanupTempFile)
