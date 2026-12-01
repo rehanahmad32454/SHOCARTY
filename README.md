@@ -1,4 +1,3 @@
-
 # 🛒 Shocarty – Full Stack E-Commerce Application
 
 Shocarty is a full-stack e-commerce web application built using the MERN stack. It provides a complete shopping experience with product browsing, search and filtering, cart management, order placement, payment integration, and an admin dashboard for managing store operations.
@@ -150,7 +149,7 @@ Shocarty is designed to work across desktop, tablet, and mobile devices, providi
 
 ```bash
 git clone https://github.com/rehanahmad32454/SHOCARTY.git
-cd SHOCARTY-BACKEND
+cd SHOCARTY
 ```
 
 ### 2. Install dependencies
@@ -161,7 +160,7 @@ npm install
 
 ### 3. Configure environment variables
 
-Create a `.env` file in the root directory and configure the required variables.
+Create a `.env` file inside the `shocarty_backend` folder and configure the required variables.
 
 ```env
 PORT=
@@ -206,15 +205,29 @@ SEARCH_MAX=
 
 ### 4. Run the development server
 
+**Backend:**
+
+Open a terminal in the project root and run:
+
 ```bash
+cd shocarty_backend
+npm install
 npm run dev
 ```
 
 The backend runs on the port specified in your `.env` file (default: `4000`).
 
+**Frontend:**
+
+Open a separate terminal in the `SHOCARTY` root directory and run:
+
+```bash
+npm run dev
+```
+
 ## 🌐 Deployment
 
-The application is deployed / intended to be deployed using:
+The application is deployed using:
 
 - **Frontend:** Vercel
 - **Backend:** Render
@@ -243,4 +256,4 @@ Shocarty is a portfolio and demonstration project, not a real commercial store. 
 
 ---
 
-⭐ If you find this project interesting, feel free to explore the repository.
+If you find this project interesting, feel free to explore the repository or leave a star ⭐. Your support is appreciated!
