@@ -29,7 +29,7 @@ export const VerifyEmail = () => {
   return (
     <div className="w-full min-h-screen flex justify-center items-center">
       <div className="flex bg-white border border-gray-200 p-4 rounded-md flex-col gap-y-4 w-sm m-4">
-        <h1 className="text-2xl font-bold">Verify Email</h1>
+        <h1 className="text-gray-500 text-2xl font-bold">Verify Email</h1>
         <p>A verification code has been sent to you. Enter the code below</p>
         <form onSubmit={verifyAndSignup} className="flex flex-col">
           <OTPInput

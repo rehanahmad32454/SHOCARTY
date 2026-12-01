@@ -296,7 +296,7 @@ const AddEditProduct = () => {
               <input
                 className="p-2 border border-gray-200 rounded-md w-full"
                 id="productName"
-                placeholder="Enter Product Name"
+                placeholder="Enter product name"
                 {...register("productName", {
                   required: "Product name is required",
                 })}
@@ -312,7 +312,7 @@ const AddEditProduct = () => {
               <textarea
                 className="w-full min-h-32 border border-gray-200 p-2 rounded-md [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
                 id="productDescription"
-                placeholder="Enter Product Description"
+                placeholder="Enter product description"
                 {...register("productDescription", {
                   required: "Product description is required",
                 })}
@@ -332,7 +332,7 @@ const AddEditProduct = () => {
                 className="p-2 border border-gray-200 rounded-md w-full"
               >
                 <option className="rounded-md" value="" disabled>
-                  Choose a Category
+                  Choose a category
                 </option>
                 {!loading &&
                   category?.map((category, index) => (
@@ -357,7 +357,7 @@ const AddEditProduct = () => {
                 className="w-full p-2 rounded-md border border-gray-200 [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
                 id="productPrice"
                 type="number"
-                placeholder="Enter Product Price"
+                placeholder="Enter product price"
                 onWheel={(e) => e.target.blur()}
                 {...register("productPrice", {
                   required: "Price is required",
