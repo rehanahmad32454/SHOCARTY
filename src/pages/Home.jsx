@@ -51,7 +51,7 @@ export const Home = () => {
         <div className="w-full flex flex-col gap-y-10">
           {loading ? (
             <HomeCategoriesSkeleton />
-          ) : homePageData && homePageData?.length > 0 ? (
+          ) : homePageData && homePageData?.categories?.length > 0 ? (
             <div className="flex flex-col gap-y-4">
               <div className="sm:text-2xl text-xl font-bold text-gray-900">
                 Shop by Category
@@ -87,7 +87,7 @@ export const Home = () => {
           )}
           {loading ? (
             <HomeFeaturedProductsSkeleton />
-          ) : homePageData && homePageData?.length > 0 ? (
+          ) : homePageData && homePageData?.featuredProducts?.length > 0 ? (
             <div className="flex flex-col gap-y-4 text-gray-900">
               <div className="flex justify-between">
                 <div className="sm:text-2xl text-xl font-bold">
