@@ -149,7 +149,7 @@ Shocarty is designed to work across desktop, tablet, and mobile devices, providi
 
 ```bash
 git clone https://github.com/rehanahmad32454/SHOCARTY.git
-cd SHOCARTY
+cd shocarty
 ```
 
 ### 2. Install dependencies
