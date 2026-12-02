@@ -17,7 +17,6 @@ import { EditProduct } from "./components/core/dashboard/EditProduct";
 import { Users } from "./components/core/dashboard/Users/Users";
 import { Profile } from "./components/core/dashboard/Settings/Profile";
 import { MyProfile } from "./components/core/dashboard/MyProfile";
-import { initializeCsrf } from "./services/axios";
 import { Orders } from "./components/core/dashboard/Orders/Orders";
 import { OrderDetails } from "./components/core/dashboard/Orders/OrderDetails";
 import { ACCOUNT_TYPE } from "./utils/constants";
@@ -33,9 +32,6 @@ import { Unauthrized } from "./components/common/Unauthrized";
 import { PageNotFound } from "./components/common/PageNotFound";
 import { ContactUs } from "./pages/ContactUs";
 function App() {
-  useEffect(() => {
-    initializeCsrf();
-  }, []);
   const [showDemoNotice, setShowDemoNotice] = useState(true);
   return (
     <div className="mx-auto w-full min-h-screen bg-violet-50">

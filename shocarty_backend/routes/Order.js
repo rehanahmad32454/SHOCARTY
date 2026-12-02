@@ -39,13 +39,7 @@ router.post(
   updateOrderStatus,
 );
 router.post("/getorders", normalLimiter, auth, getOrders);
-router.post(
-  "/cancelorder",
-  normalLimiter,
-  auth,
-  doubleCsrfProtection,
-  cancelOrder,
-);
+router.post("/cancelorder", normalLimiter, auth, isCustomer, cancelOrder);
 router.post(
   "/markpaymentfailed",
   normalLimiter,

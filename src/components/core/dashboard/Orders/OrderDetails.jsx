@@ -100,7 +100,7 @@ export const OrderDetails = () => {
             <div className="w-full flex flex-col gap-2">
               <div className="text-lg font-semibold">Order items</div>
               {order?.orderItems?.map((item) => (
-                <div className="flex flex-col gap-2">
+                <div key={item._id} className="flex flex-col gap-2">
                   <div className="w-full flex sm:flex-row flex-col gap-4">
                     <div className="flex justify-center items-center p-2 h-24 sm:w-24 w-full rounded-lg border border-gray-200 bg-white">
                       <img

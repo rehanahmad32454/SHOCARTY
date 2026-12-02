@@ -48,6 +48,6 @@ router.post(
   isAdmin,
   unBlockUser,
 );
-router.get("/csrfToken", auth, getCsrfToken);
+router.get("/csrftoken", auth, getCsrfToken);
 
 export default router;

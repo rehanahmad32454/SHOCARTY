@@ -4,6 +4,6 @@ export const setCsrfToken = (token) => {
   csrfToken = token;
 };
 
-export const getCsrfToken = (token) => {
+export const getCsrfToken = () => {
   return csrfToken;
 };
