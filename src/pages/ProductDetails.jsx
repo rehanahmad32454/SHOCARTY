@@ -95,6 +95,7 @@ export const ProductDetails = () => {
                         className={`${selectedImage.includes(image) ? "outline-2 outline-violet-600" : "outline outline-gray-200"} bg-white cursor-pointer h-20 w-20 rounded-lg flex justify-center items-center`}
                         key={image}
                         onMouseEnter={() => setSelectedImage(image)}
+                        onClick={() => setSelectedImage(image)}
                       >
                         <img
                           className="max-w-full max-h-full object-contain rounded-lg"
