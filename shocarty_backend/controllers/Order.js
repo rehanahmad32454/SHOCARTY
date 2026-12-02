@@ -484,8 +484,6 @@ export const getOrder = async (req, res) => {
   try {
     console.log("Payments : getOrder() : Exceution Start");
     const { orderId } = req.body;
-    console.log("Get Order Body:", req.body);
-    console.log("Order ID:", req.body.orderId);
     const order = await Order.findOne({ _id: orderId }).lean();
     if (!isValidMongoId(orderId)) {
       return errorResponse(res, {
