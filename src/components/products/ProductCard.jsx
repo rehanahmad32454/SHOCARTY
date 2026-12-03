@@ -4,6 +4,7 @@ import useAuth from "../../hooks/useAuth";
 import { addToCart } from "../../services/operations/cartApi";
 import { useDispatch } from "react-redux";
 import { setCart } from "../../slices/cartSlice";
+
 export const ProductCard = ({
   _id: productId,
   productName,

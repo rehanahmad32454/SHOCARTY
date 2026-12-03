@@ -59,7 +59,7 @@ export const getProduct = (productId) => {
   return async (dispatch) => {
     try {
       dispatch(setProductLoading(true));
-      const res = await privateConnector("POST", GETPRODUCT_API, { productId });
+      const res = await publicConnector("POST", GETPRODUCT_API, { productId });
       dispatch(setProduct(res?.data?.data?.product));
       dispatch(setEditMode(true));
     } catch (error) {

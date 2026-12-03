@@ -3,6 +3,7 @@ import useAuth from "../../../hooks/useAuth";
 import { Link } from "react-router-dom";
 import { MdEdit } from "react-icons/md";
 import { dateOfBirthFormatter } from "../../../utils/dateOfBirthFormatter";
+
 export const MyProfile = () => {
   const { user } = useAuth();
   return (

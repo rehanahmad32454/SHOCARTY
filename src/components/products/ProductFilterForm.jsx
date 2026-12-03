@@ -6,6 +6,7 @@ import { FiSliders } from "react-icons/fi";
 import { RxCross1 } from "react-icons/rx";
 import { ProductFilterSkeleton } from "../common/skeletons/ProductFilterSkeleton";
 import { SORT_OPTIONS } from "../../../src/data/sortOptions";
+
 export const ProductFilterForm = ({ setHide }) => {
   const [searchParams, setSearchParams] = useSearchParams();
   const categoryId = searchParams.get("categoryId");

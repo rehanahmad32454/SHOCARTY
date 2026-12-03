@@ -2,6 +2,7 @@ import React from "react";
 import { footerLinks } from "../../data/footer-content";
 import { Link } from "react-router-dom";
 import { FaGithub, FaLinkedin, FaYoutube } from "react-icons/fa";
+
 export const Footer = () => {
   const icons = { FaLinkedin, FaGithub, FaYoutube };
   return (

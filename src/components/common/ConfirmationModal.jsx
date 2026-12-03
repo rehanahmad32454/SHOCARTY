@@ -1,4 +1,5 @@
 import React from "react";
+
 export const ConfirmationModal = ({ modalData, Loading }) => {
   return (
     <div className="fixed p-4 flex justify-center items-center z-50 inset-0 bg-slate-900/40 backdrop-blur-xs">

@@ -1,8 +1,6 @@
-import React, { useState } from "react";
+import React from "react";
 
 const Tab = ({ tab, field, setField }) => {
-  const [currentTab, setCurrentTab] = useState(null);
-
   return (
     <div className="w-fit outline-none border border-gray-200 flex gap-x-1 outline rounded-full p-1">
       {tab.map((t) => (

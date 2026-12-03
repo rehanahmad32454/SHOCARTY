@@ -1,5 +1,5 @@
 import "./App.css";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { Route, Routes } from "react-router-dom";
 import { Navbar } from "./components/common/Navbar";
 import { Login } from "./pages/Login";
@@ -31,6 +31,7 @@ import { ProductDetails } from "./pages/ProductDetails";
 import { Unauthrized } from "./components/common/Unauthrized";
 import { PageNotFound } from "./components/common/PageNotFound";
 import { ContactUs } from "./pages/ContactUs";
+
 function App() {
   const [showDemoNotice, setShowDemoNotice] = useState(true);
   return (

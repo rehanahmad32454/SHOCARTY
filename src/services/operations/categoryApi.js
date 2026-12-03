@@ -1,6 +1,6 @@
 import toast from "react-hot-toast";
 import { CategoryEndPoints } from "../apis";
-import { privateConnector } from "../apiConnectors";
+import { privateConnector, publicConnector } from "../apiConnectors";
 import {
   resetCategoryForm,
   setcategory,
@@ -52,7 +52,7 @@ export function getCategory(categoryId) {
   return async (dispatch) => {
     try {
       dispatch(setCategoryLoading(true));
-      const res = await privateConnector("POST", GETCATEGORY_API, {
+      const res = await publicConnector("POST", GETCATEGORY_API, {
         categoryId,
       });
       dispatch(setcategory(res?.data?.data?.category));

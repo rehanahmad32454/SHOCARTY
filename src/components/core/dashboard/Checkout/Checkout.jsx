@@ -6,7 +6,7 @@ import { ReviewOrder } from "./ReviewOrder";
 import { useEffect } from "react";
 import { resetOrder } from "../../../../slices/orderSlice";
 import { getCartDetails } from "../../../../services/operations/cartApi";
-import { Navigate, useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 
 export const Checkout = () => {
   const navigate = useNavigate();
